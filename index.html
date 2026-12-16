@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>株レポ 2026-12-16 08:42</title>
+<title>株レポ 2026-12-16 11:33</title>
 <style>
 :root { color-scheme: dark;
   --bg:#0b0e14; --card:#151a23; --card2:#1b2230; --border:#242c3a;
@@ -176,7 +176,7 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
 <body>
 <header class="appbar">
   <span class="logo">📈 株レポ</span>
-  <span class="when">2026-12-16<br>更新 08:42</span>
+  <span class="when">2026-12-16<br>更新 11:33</span>
   <button class="iconbtn" id="btn-archive" title="過去レポート">🗓</button>
   <button class="iconbtn" id="btn-dispatch" title="今すぐデータ更新">🔄</button>
   <button class="iconbtn" id="btn-reload" title="再読み込み">↻</button>
@@ -186,10 +186,10 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
   <div class="errbar">⚠ データ取得失敗 1銘柄 （前日キャッシュで代替の可能性）: 9613</div>
   <div class="errbar" id="prices-warn" style="display:none"></div>
 
-  <div class="mstrip"><div class="mchip"><span class="k">地合い</span><span class="v">✅OK</span></div><div class="mchip"><span class="k">日経先物</span><span class="v up">+0.2%</span></div><div class="mchip"><span class="k">日経平均</span><span class="v up">+1.9%</span></div><div class="mchip"><span class="k">SOX</span><span class="v down">-0.5%</span></div><div class="mchip"><span class="k">NYダウ</span><span class="v down">-1.6%</span></div><div class="mchip"><span class="k">ドル円</span><span class="v ">161.8円</span></div></div>
+  <div class="mstrip"><div class="mchip"><span class="k">地合い</span><span class="v">⛔NG</span></div><div class="mchip"><span class="k">日経先物</span><span class="v up">+0.0%</span></div><div class="mchip"><span class="k">日経平均</span><span class="v down">-2.3%</span></div><div class="mchip"><span class="k">SOX</span><span class="v down">-0.5%</span></div><div class="mchip"><span class="k">NYダウ</span><span class="v down">-1.6%</span></div><div class="mchip"><span class="k">ドル円</span><span class="v ">161.8円</span></div></div>
 
   <div class="dash">
-    <div class="cell"><div class="num" style="color:var(--gold)">1</div>
+    <div class="cell"><div class="num" style="color:var(--gold)">3</div>
       <div class="lbl">🎯 本命</div></div>
     <div class="cell"><div class="num">10</div>
       <div class="lbl">候補合計</div></div>
@@ -200,10 +200,10 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
   </div>
 
   
-    <div class="banner" style="background:#1f9d55">
-      <div class="banner-top">✅ 地合い: OK</div>
-      <div class="banner-metrics">先物 +0.2% / 日経 +1.9% / SOX -0.5% / ダウ -1.6% / 為替 161.8円</div>
-      <div class="banner-reasons">日経 +1.9%　先物 +0.2%</div>
+    <div class="banner" style="background:#c0392b">
+      <div class="banner-top">⛔ 地合い: NG</div>
+      <div class="banner-metrics">先物 +0.0% / 日経 -2.3% / SOX -0.5% / ダウ -1.6% / 為替 161.8円</div>
+      <div class="banner-reasons">日経 -2.3%（大幅安）→ 本日は見送り推奨　先物 +0.0%</div>
     </div>
 
   <section class="tabpanel active" id="tab-cand">
@@ -213,354 +213,354 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
       <span class="muted">→ 許容損失 1.0% / 上限 5銘柄で株数を自動計算</span>
     </div>
     <h2>■ 新規候補</h2>
-    <div class="tierhead" style="border-color:#f0b90b"><b>🎯 本命</b> <span class="muted">3系統以上の根拠 or 開示材料あり（1件）</span></div>
-    <details class="card" data-code="7912"
-             data-in="2609.5" data-stop="2473.5">
+    <div class="seemikakuri">⛔ 本日は地合いNGのため「見送り」推奨。以下は参考候補（IN非推奨）。</div><div class="tierhead" style="border-color:#f0b90b"><b>🎯 本命</b> <span class="muted">3系統以上の根拠 or 開示材料あり（3件）</span></div>
+    <details class="card gated-card" data-code="9201"
+             data-in="3746.0" data-stop="3564.2">
+      <summary>
+        <div class="card-head">
+          <span class="rank rank-S">1</span>
+          <div class="tinfo">
+            <div class="name">日本航空</div>
+            <div class="csub">9201・出来高0.89倍・代金78.2億</div>
+          </div>
+          <div class="card-right">
+            <div>
+              <span class="px" data-code="9201">3,746</span>
+              <span class="pxchg" data-code="9201"></span>
+            </div>
+            <canvas class="spark" data-code="9201"></canvas>
+          </div>
+        </div>
+        <div class="card-sub"><span class="tag">⑦統計・アノマリー</span><span class="tag">③テクニカル</span><span class="tag">②出来高・需給</span><span class="score">72</span></div>
+      </summary>
+      <div class="card-body">
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
+        <ul class="hits"><li><b>60日高値ブレイク</b> — 直近60日高値(3728)を上抜け</li><li><b>MACDゴールデンクロス</b> — 直近でGC（0ライン付近・信頼度高）</li><li><b>BBスクイーズ</b> — バンド幅縮小→エクスパンション初動の可能性</li><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li><li><b>52週高値圏</b> — モメンタム継続の統計的優位（52週高値更新圏）</li></ul>
+        <div class="levels">
+          <div><span class="k">IN目安</span><span class="v">3,746.0円</span></div>
+          <div><span class="k">損切り</span><span class="v">3,564.2円 (-4.9%)</span></div>
+          <div><span class="k">目標</span><span class="v">4,018.8円 (+7.3%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="9201">100株（コスト約374,600円）</span></div>
+        </div>
+        <div class="btnrow">
+          <button class="btn chartbtn" data-code="9201" data-name="日本航空">📈 チャート</button>
+          <button class="btn buy buybtn" data-code="9201" data-name="日本航空"
+                  data-in="3746.0">🛒 購入登録</button>
+        </div>
+      </div>
+    </details>
+    <details class="card gated-card" data-code="9202"
+             data-in="3563.0" data-stop="3396.4">
       <summary>
         <div class="card-head">
           <span class="rank rank-S">2</span>
           <div class="tinfo">
-            <div class="name">大日本印刷</div>
-            <div class="csub">7912・出来高1.03倍・代金52.2億</div>
+            <div class="name">ANAホールディングス</div>
+            <div class="csub">9202・出来高0.59倍・代金154.0億</div>
           </div>
           <div class="card-right">
             <div>
-              <span class="px" data-code="7912">2,610</span>
+              <span class="px" data-code="9202">3,563</span>
+              <span class="pxchg" data-code="9202"></span>
+            </div>
+            <canvas class="spark" data-code="9202"></canvas>
+          </div>
+        </div>
+        <div class="card-sub"><span class="tag">⑦統計・アノマリー</span><span class="tag">③テクニカル</span><span class="tag">②出来高・需給</span><span class="score">71</span></div>
+      </summary>
+      <div class="card-body">
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
+        <ul class="hits"><li><b>60日高値ブレイク</b> — 直近60日高値(3528)を上抜け</li><li><b>MACDゴールデンクロス</b> — 直近でGC（0ライン付近・信頼度高）</li><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li><li><b>52週高値圏</b> — モメンタム継続の統計的優位（52週高値更新圏）</li></ul>
+        <div class="levels">
+          <div><span class="k">IN目安</span><span class="v">3,563.0円</span></div>
+          <div><span class="k">損切り</span><span class="v">3,396.4円 (-4.7%)</span></div>
+          <div><span class="k">目標</span><span class="v">3,813.0円 (+7.0%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="9202">100株（コスト約356,300円）</span></div>
+        </div>
+        <div class="btnrow">
+          <button class="btn chartbtn" data-code="9202" data-name="ANAホールディングス">📈 チャート</button>
+          <button class="btn buy buybtn" data-code="9202" data-name="ANAホールディングス"
+                  data-in="3563.0">🛒 購入登録</button>
+        </div>
+      </div>
+    </details>
+    <details class="card gated-card" data-code="7912"
+             data-in="2581.0" data-stop="2445.8">
+      <summary>
+        <div class="card-head">
+          <span class="rank rank-S">3</span>
+          <div class="tinfo">
+            <div class="name">大日本印刷</div>
+            <div class="csub">7912・出来高0.23倍・代金50.4億</div>
+          </div>
+          <div class="card-right">
+            <div>
+              <span class="px" data-code="7912">2,581</span>
               <span class="pxchg" data-code="7912"></span>
             </div>
             <canvas class="spark" data-code="7912"></canvas>
           </div>
         </div>
-        <div class="card-sub"><span class="tag">①カタリスト（開示）</span><span class="tag">③テクニカル</span><span class="score">48</span></div>
+        <div class="card-sub"><span class="tag">①カタリスト（開示）</span><span class="tag">③テクニカル</span><span class="score">46</span></div>
       </summary>
       <div class="card-body">
-        
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
         <ul class="hits"><li><b>BBスクイーズ</b> — バンド幅縮小→エクスパンション初動の可能性</li><li><b>材料開示: 特別利益</b> — 2026-12-15 19:30 連結子会社（株式会社インテリジェント ウェイブ）株式に対する公開買付けに係る契約締結及び特別利益</li></ul>
         <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">2,609.5円</span></div>
-          <div><span class="k">損切り</span><span class="v">2,473.5円 (-5.2%)</span></div>
-          <div><span class="k">目標</span><span class="v">2,813.5円 (+7.8%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="7912">200株（コスト約521,900円）</span></div>
+          <div><span class="k">IN目安</span><span class="v">2,581.0円</span></div>
+          <div><span class="k">損切り</span><span class="v">2,445.8円 (-5.2%)</span></div>
+          <div><span class="k">目標</span><span class="v">2,783.8円 (+7.9%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="7912">200株（コスト約516,200円）</span></div>
         </div>
         <div class="btnrow">
           <button class="btn chartbtn" data-code="7912" data-name="大日本印刷">📈 チャート</button>
           <button class="btn buy buybtn" data-code="7912" data-name="大日本印刷"
-                  data-in="2609.5">🛒 購入登録</button>
+                  data-in="2581.0">🛒 購入登録</button>
         </div>
       </div>
-    </details><div class="tierhead" style="border-color:#3b82f6"><b>◎ 有力</b> <span class="muted">2系統の根拠（1件）</span></div>
-    <details class="card" data-code="4901"
-             data-in="3941.0" data-stop="3763.4">
-      <summary>
-        <div class="card-head">
-          <span class="rank rank-A">1</span>
-          <div class="tinfo">
-            <div class="name">富士フイルムホールディングス</div>
-            <div class="csub">4901・出来高1.1倍・代金159.1億</div>
-          </div>
-          <div class="card-right">
-            <div>
-              <span class="px" data-code="4901">3,941</span>
-              <span class="pxchg" data-code="4901"></span>
-            </div>
-            <canvas class="spark" data-code="4901"></canvas>
-          </div>
-        </div>
-        <div class="card-sub"><span class="tag">⑦統計・アノマリー</span><span class="tag">③テクニカル</span><span class="score">48</span></div>
-      </summary>
-      <div class="card-body">
-        
-        <ul class="hits"><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li><li><b>52週高値圏</b> — モメンタム継続の統計的優位（52週高値更新圏）</li></ul>
-        <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">3,941.0円</span></div>
-          <div><span class="k">損切り</span><span class="v">3,763.4円 (-4.5%)</span></div>
-          <div><span class="k">目標</span><span class="v">4,207.4円 (+6.8%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="4901">100株（コスト約394,100円）</span></div>
-        </div>
-        <div class="btnrow">
-          <button class="btn chartbtn" data-code="4901" data-name="富士フイルムホールディングス">📈 チャート</button>
-          <button class="btn buy buybtn" data-code="4901" data-name="富士フイルムホールディングス"
-                  data-in="3941.0">🛒 購入登録</button>
-        </div>
-      </div>
-    </details><div class="tierhead" style="border-color:#57606a"><b>△ 参考</b> <span class="muted">根拠1系統（監視向き）（8件）</span></div>
-    <details class="card" data-code="4543"
-             data-in="2574.0" data-stop="2399.9">
-      <summary>
-        <div class="card-head">
-          <span class="rank rank-B">3</span>
-          <div class="tinfo">
-            <div class="name">テルモ</div>
-            <div class="csub">4543・出来高1.3倍・代金154.4億</div>
-          </div>
-          <div class="card-right">
-            <div>
-              <span class="px" data-code="4543">2,574</span>
-              <span class="pxchg" data-code="4543"></span>
-            </div>
-            <canvas class="spark" data-code="4543"></canvas>
-          </div>
-        </div>
-        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">25</span></div>
-      </summary>
-      <div class="card-body">
-        
-        <ul class="hits"><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li></ul>
-        <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">2,574.0円</span></div>
-          <div><span class="k">損切り</span><span class="v">2,399.9円 (-6.8%)</span></div>
-          <div><span class="k">目標</span><span class="v">2,835.2円 (+10.1%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="4543">100株（コスト約257,400円）</span></div>
-        </div>
-        <div class="btnrow">
-          <button class="btn chartbtn" data-code="4543" data-name="テルモ">📈 チャート</button>
-          <button class="btn buy buybtn" data-code="4543" data-name="テルモ"
-                  data-in="2574.0">🛒 購入登録</button>
-        </div>
-      </div>
-    </details>
-    <details class="card" data-code="7270"
-             data-in="2819.5" data-stop="2687.0">
+    </details><div class="tierhead" style="border-color:#57606a"><b>△ 参考</b> <span class="muted">根拠1系統（監視向き）（7件）</span></div>
+    <details class="card gated-card" data-code="9766"
+             data-in="30130.0" data-stop="27703.5">
       <summary>
         <div class="card-head">
           <span class="rank rank-B">4</span>
           <div class="tinfo">
-            <div class="name">SUBARU</div>
-            <div class="csub">7270・出来高1.28倍・代金93.6億</div>
+            <div class="name">コナミグループ</div>
+            <div class="csub">9766・出来高0.95倍・代金208.9億</div>
           </div>
           <div class="card-right">
             <div>
-              <span class="px" data-code="7270">2,820</span>
-              <span class="pxchg" data-code="7270"></span>
+              <span class="px" data-code="9766">30,130</span>
+              <span class="pxchg" data-code="9766"></span>
             </div>
-            <canvas class="spark" data-code="7270"></canvas>
+            <canvas class="spark" data-code="9766"></canvas>
+          </div>
+        </div>
+        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">24</span></div>
+      </summary>
+      <div class="card-body">
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
+        <ul class="hits"><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li></ul>
+        <div class="levels">
+          <div><span class="k">IN目安</span><span class="v">30,130.0円</span></div>
+          <div><span class="k">損切り</span><span class="v">27,703.5円 (-8.1%)</span></div>
+          <div><span class="k">目標</span><span class="v">33,769.8円 (+12.1%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="9766">—（許容損失に対し値幅が大きく、単元(100株)に満たない）</span></div>
+        </div>
+        <div class="btnrow">
+          <button class="btn chartbtn" data-code="9766" data-name="コナミグループ">📈 チャート</button>
+          <button class="btn buy buybtn" data-code="9766" data-name="コナミグループ"
+                  data-in="30130.0">🛒 購入登録</button>
+        </div>
+      </div>
+    </details>
+    <details class="card gated-card" data-code="9984"
+             data-in="3638.0" data-stop="2884.6">
+      <summary>
+        <div class="card-head">
+          <span class="rank rank-B">5</span>
+          <div class="tinfo">
+            <div class="name">ソフトバンクグループ</div>
+            <div class="csub">9984・出来高0.62倍・代金2849.9億</div>
+          </div>
+          <div class="card-right">
+            <div>
+              <span class="px" data-code="9984">3,638</span>
+              <span class="pxchg" data-code="9984"></span>
+            </div>
+            <canvas class="spark" data-code="9984"></canvas>
           </div>
         </div>
         <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">25</span></div>
       </summary>
       <div class="card-body">
-        
-        <ul class="hits"><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li></ul>
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
+        <ul class="hits"><li><b>RSI 50超え</b> — RSI 52（トレンド転換の目安）</li><li><b>ヒゲ分析で損切り調整</b> — 直近ヒゲ安値2982円の狩り帯を回避 2992→2885円</li></ul>
         <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">2,819.5円</span></div>
-          <div><span class="k">損切り</span><span class="v">2,687.0円 (-4.7%)</span></div>
-          <div><span class="k">目標</span><span class="v">3,018.3円 (+7.1%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="7270">200株（コスト約563,900円）</span></div>
+          <div><span class="k">IN目安</span><span class="v">3,638.0円</span></div>
+          <div><span class="k">損切り</span><span class="v">2,884.6円 (-20.7%)</span></div>
+          <div><span class="k">目標</span><span class="v">4,606.6円 (+26.6%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="9984">—（許容損失に対し値幅が大きく、単元(100株)に満たない）</span></div>
         </div>
         <div class="btnrow">
-          <button class="btn chartbtn" data-code="7270" data-name="SUBARU">📈 チャート</button>
-          <button class="btn buy buybtn" data-code="7270" data-name="SUBARU"
-                  data-in="2819.5">🛒 購入登録</button>
+          <button class="btn chartbtn" data-code="9984" data-name="ソフトバンクグループ">📈 チャート</button>
+          <button class="btn buy buybtn" data-code="9984" data-name="ソフトバンクグループ"
+                  data-in="3638.0">🛒 購入登録</button>
         </div>
       </div>
     </details>
-    <details class="card" data-code="1803"
-             data-in="2212.5" data-stop="2080.8">
+    <details class="card gated-card" data-code="8830"
+             data-in="3542.0" data-stop="3341.1">
       <summary>
         <div class="card-head">
-          <span class="rank rank-B">5</span>
+          <span class="rank rank-B">6</span>
           <div class="tinfo">
-            <div class="name">清水建設</div>
-            <div class="csub">1803・出来高1.18倍・代金70.0億</div>
+            <div class="name">住友不動産</div>
+            <div class="csub">8830・出来高0.49倍・代金108.3億</div>
           </div>
           <div class="card-right">
             <div>
-              <span class="px" data-code="1803">2,212</span>
+              <span class="px" data-code="8830">3,542</span>
+              <span class="pxchg" data-code="8830"></span>
+            </div>
+            <canvas class="spark" data-code="8830"></canvas>
+          </div>
+        </div>
+        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">23</span></div>
+      </summary>
+      <div class="card-body">
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
+        <ul class="hits"><li><b>MACDゴールデンクロス</b> — 直近でGC（0ライン付近・信頼度高）</li></ul>
+        <div class="levels">
+          <div><span class="k">IN目安</span><span class="v">3,542.0円</span></div>
+          <div><span class="k">損切り</span><span class="v">3,341.1円 (-5.7%)</span></div>
+          <div><span class="k">目標</span><span class="v">3,843.4円 (+8.5%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="8830">100株（コスト約354,200円）</span></div>
+        </div>
+        <div class="btnrow">
+          <button class="btn chartbtn" data-code="8830" data-name="住友不動産">📈 チャート</button>
+          <button class="btn buy buybtn" data-code="8830" data-name="住友不動産"
+                  data-in="3542.0">🛒 購入登録</button>
+        </div>
+      </div>
+    </details>
+    <details class="card gated-card" data-code="1803"
+             data-in="2170.5" data-stop="2037.4">
+      <summary>
+        <div class="card-head">
+          <span class="rank rank-B">7</span>
+          <div class="tinfo">
+            <div class="name">清水建設</div>
+            <div class="csub">1803・出来高0.48倍・代金66.9億</div>
+          </div>
+          <div class="card-right">
+            <div>
+              <span class="px" data-code="1803">2,170</span>
               <span class="pxchg" data-code="1803"></span>
             </div>
             <canvas class="spark" data-code="1803"></canvas>
           </div>
         </div>
-        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">25</span></div>
+        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">23</span></div>
       </summary>
       <div class="card-body">
-        
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
         <ul class="hits"><li><b>25/75日ゴールデンクロス</b> — 中期トレンド転換シグナル</li></ul>
         <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">2,212.5円</span></div>
-          <div><span class="k">損切り</span><span class="v">2,080.8円 (-6.0%)</span></div>
-          <div><span class="k">目標</span><span class="v">2,410.1円 (+8.9%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="1803">200株（コスト約442,500円）</span></div>
+          <div><span class="k">IN目安</span><span class="v">2,170.5円</span></div>
+          <div><span class="k">損切り</span><span class="v">2,037.4円 (-6.1%)</span></div>
+          <div><span class="k">目標</span><span class="v">2,370.1円 (+9.2%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="1803">200株（コスト約434,100円）</span></div>
         </div>
         <div class="btnrow">
           <button class="btn chartbtn" data-code="1803" data-name="清水建設">📈 チャート</button>
           <button class="btn buy buybtn" data-code="1803" data-name="清水建設"
-                  data-in="2212.5">🛒 購入登録</button>
+                  data-in="2170.5">🛒 購入登録</button>
         </div>
       </div>
     </details>
-    <details class="card" data-code="3092"
-             data-in="1217.0" data-stop="1118.8">
-      <summary>
-        <div class="card-head">
-          <span class="rank rank-B">6</span>
-          <div class="tinfo">
-            <div class="name">ZOZO</div>
-            <div class="csub">3092・出来高1.14倍・代金34.4億</div>
-          </div>
-          <div class="card-right">
-            <div>
-              <span class="px" data-code="3092">1,217</span>
-              <span class="pxchg" data-code="3092"></span>
-            </div>
-            <canvas class="spark" data-code="3092"></canvas>
-          </div>
-        </div>
-        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">27</span></div>
-      </summary>
-      <div class="card-body">
-        
-        <ul class="hits"><li><b>MACDゴールデンクロス</b> — 直近でGC（0ライン付近・信頼度高）</li><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li><li><b>ヒゲ分析で損切り調整</b> — 直近ヒゲ安値1129円の狩り帯を回避 1149→1119円</li></ul>
-        <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">1,217.0円</span></div>
-          <div><span class="k">損切り</span><span class="v">1,118.8円 (-8.1%)</span></div>
-          <div><span class="k">目標</span><span class="v">1,318.8円 (+8.4%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="3092">300株（コスト約365,100円）</span></div>
-        </div>
-        <div class="btnrow">
-          <button class="btn chartbtn" data-code="3092" data-name="ZOZO">📈 チャート</button>
-          <button class="btn buy buybtn" data-code="3092" data-name="ZOZO"
-                  data-in="1217.0">🛒 購入登録</button>
-        </div>
-      </div>
-    </details>
-    <details class="card" data-code="9008"
-             data-in="739.6" data-stop="698.1">
-      <summary>
-        <div class="card-head">
-          <span class="rank rank-B">7</span>
-          <div class="tinfo">
-            <div class="name">京王電鉄</div>
-            <div class="csub">9008・出来高1.13倍・代金17.5億</div>
-          </div>
-          <div class="card-right">
-            <div>
-              <span class="px" data-code="9008">740</span>
-              <span class="pxchg" data-code="9008"></span>
-            </div>
-            <canvas class="spark" data-code="9008"></canvas>
-          </div>
-        </div>
-        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">26</span></div>
-      </summary>
-      <div class="card-body">
-        
-        <ul class="hits"><li><b>MACDゴールデンクロス</b> — 直近でGC（0ライン付近・信頼度高）</li><li><b>ヒゲ分析で損切り調整</b> — 直近ヒゲ安値703円の狩り帯を回避 706→698円</li></ul>
-        <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">739.6円</span></div>
-          <div><span class="k">損切り</span><span class="v">698.1円 (-5.6%)</span></div>
-          <div><span class="k">目標</span><span class="v">790.0円 (+6.8%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="9008">700株（コスト約517,720円）</span></div>
-        </div>
-        <div class="btnrow">
-          <button class="btn chartbtn" data-code="9008" data-name="京王電鉄">📈 チャート</button>
-          <button class="btn buy buybtn" data-code="9008" data-name="京王電鉄"
-                  data-in="739.6">🛒 購入登録</button>
-        </div>
-      </div>
-    </details>
-    <details class="card" data-code="2413"
-             data-in="1806.5" data-stop="1642.4">
+    <details class="card gated-card" data-code="6532"
+             data-in="14150.0" data-stop="12830.6">
       <summary>
         <div class="card-head">
           <span class="rank rank-B">8</span>
           <div class="tinfo">
-            <div class="name">エムスリー</div>
-            <div class="csub">2413・出来高1.12倍・代金46.1億</div>
+            <div class="name">ベイカレント</div>
+            <div class="csub">6532・出来高0.47倍・代金266.5億</div>
           </div>
           <div class="card-right">
             <div>
-              <span class="px" data-code="2413">1,806</span>
-              <span class="pxchg" data-code="2413"></span>
+              <span class="px" data-code="6532">14,150</span>
+              <span class="pxchg" data-code="6532"></span>
             </div>
-            <canvas class="spark" data-code="2413"></canvas>
+            <canvas class="spark" data-code="6532"></canvas>
           </div>
         </div>
-        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">27</span></div>
+        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">23</span></div>
       </summary>
       <div class="card-body">
-        
-        <ul class="hits"><li><b>RSI 50超え</b> — RSI 55（トレンド転換の目安）</li><li><b>MACDゴールデンクロス</b> — 直近でGC（0ライン付近・信頼度高）</li><li><b>ヒゲ分析で損切り調整</b> — 直近ヒゲ安値1658円の狩り帯を回避 1699→1642円</li></ul>
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
+        <ul class="hits"><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li></ul>
         <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">1,806.5円</span></div>
-          <div><span class="k">損切り</span><span class="v">1,642.4円 (-9.1%)</span></div>
-          <div><span class="k">目標</span><span class="v">1,967.7円 (+8.9%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="2413">100株（コスト約180,650円）</span></div>
+          <div><span class="k">IN目安</span><span class="v">14,150.0円</span></div>
+          <div><span class="k">損切り</span><span class="v">12,830.6円 (-9.3%)</span></div>
+          <div><span class="k">目標</span><span class="v">16,129.1円 (+14.0%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="6532">—（許容損失に対し値幅が大きく、単元(100株)に満たない）</span></div>
         </div>
         <div class="btnrow">
-          <button class="btn chartbtn" data-code="2413" data-name="エムスリー">📈 チャート</button>
-          <button class="btn buy buybtn" data-code="2413" data-name="エムスリー"
-                  data-in="1806.5">🛒 購入登録</button>
+          <button class="btn chartbtn" data-code="6532" data-name="ベイカレント">📈 チャート</button>
+          <button class="btn buy buybtn" data-code="6532" data-name="ベイカレント"
+                  data-in="14150.0">🛒 購入登録</button>
         </div>
       </div>
     </details>
-    <details class="card" data-code="3402"
-             data-in="1443.5" data-stop="1360.6">
+    <details class="card gated-card" data-code="4502"
+             data-in="6965.0" data-stop="6587.0">
       <summary>
         <div class="card-head">
           <span class="rank rank-B">9</span>
           <div class="tinfo">
-            <div class="name">東レ</div>
-            <div class="csub">3402・出来高1.11倍・代金89.0億</div>
+            <div class="name">武田薬品工業</div>
+            <div class="csub">4502・出来高0.44倍・代金378.0億</div>
           </div>
           <div class="card-right">
             <div>
-              <span class="px" data-code="3402">1,444</span>
-              <span class="pxchg" data-code="3402"></span>
+              <span class="px" data-code="4502">6,965</span>
+              <span class="pxchg" data-code="4502"></span>
             </div>
-            <canvas class="spark" data-code="3402"></canvas>
+            <canvas class="spark" data-code="4502"></canvas>
           </div>
         </div>
-        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">25</span></div>
+        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">23</span></div>
       </summary>
       <div class="card-body">
-        
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
         <ul class="hits"><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li></ul>
         <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">1,443.5円</span></div>
-          <div><span class="k">損切り</span><span class="v">1,360.6円 (-5.7%)</span></div>
-          <div><span class="k">目標</span><span class="v">1,567.8円 (+8.6%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="3402">300株（コスト約433,050円）</span></div>
+          <div><span class="k">IN目安</span><span class="v">6,965.0円</span></div>
+          <div><span class="k">損切り</span><span class="v">6,587.0円 (-5.4%)</span></div>
+          <div><span class="k">目標</span><span class="v">7,532.1円 (+8.1%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="4502">—（許容損失に対し値幅が大きく、単元(100株)に満たない）</span></div>
         </div>
         <div class="btnrow">
-          <button class="btn chartbtn" data-code="3402" data-name="東レ">📈 チャート</button>
-          <button class="btn buy buybtn" data-code="3402" data-name="東レ"
-                  data-in="1443.5">🛒 購入登録</button>
+          <button class="btn chartbtn" data-code="4502" data-name="武田薬品工業">📈 チャート</button>
+          <button class="btn buy buybtn" data-code="4502" data-name="武田薬品工業"
+                  data-in="6965.0">🛒 購入登録</button>
         </div>
       </div>
     </details>
-    <details class="card" data-code="8725"
-             data-in="4962.0" data-stop="4671.9">
+    <details class="card gated-card" data-code="8801"
+             data-in="1546.5" data-stop="1469.4">
       <summary>
         <div class="card-head">
           <span class="rank rank-B">10</span>
           <div class="tinfo">
-            <div class="name">MS&amp;ADインシュアランスグループ</div>
-            <div class="csub">8725・出来高1.06倍・代金246.4億</div>
+            <div class="name">三井不動産</div>
+            <div class="csub">8801・出来高0.44倍・代金130.2億</div>
           </div>
           <div class="card-right">
             <div>
-              <span class="px" data-code="8725">4,962</span>
-              <span class="pxchg" data-code="8725"></span>
+              <span class="px" data-code="8801">1,546</span>
+              <span class="pxchg" data-code="8801"></span>
             </div>
-            <canvas class="spark" data-code="8725"></canvas>
+            <canvas class="spark" data-code="8801"></canvas>
           </div>
         </div>
-        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">25</span></div>
+        <div class="card-sub"><span class="tag">③テクニカル</span><span class="score">23</span></div>
       </summary>
       <div class="card-body">
-        
-        <ul class="hits"><li><b>パーフェクトオーダー</b> — 25&gt;75&gt;200日線の上昇配列</li></ul>
+        <div class="gated">⛔ 地合いNGのため本日は見送り推奨</div>
+        <ul class="hits"><li><b>MACDゴールデンクロス</b> — 直近でGC（0ライン付近・信頼度高）</li></ul>
         <div class="levels">
-          <div><span class="k">IN目安</span><span class="v">4,962.0円</span></div>
-          <div><span class="k">損切り</span><span class="v">4,671.9円 (-5.8%)</span></div>
-          <div><span class="k">目標</span><span class="v">5,397.2円 (+8.8%)</span></div>
-          <div><span class="k">株数目安</span><span class="v shares" data-code="8725">100株（コスト約496,200円）</span></div>
+          <div><span class="k">IN目安</span><span class="v">1,546.5円</span></div>
+          <div><span class="k">損切り</span><span class="v">1,469.4円 (-5.0%)</span></div>
+          <div><span class="k">目標</span><span class="v">1,662.1円 (+7.5%)</span></div>
+          <div><span class="k">株数目安</span><span class="v shares" data-code="8801">300株（コスト約463,950円）</span></div>
         </div>
         <div class="btnrow">
-          <button class="btn chartbtn" data-code="8725" data-name="MS&amp;ADインシュアランスグループ">📈 チャート</button>
-          <button class="btn buy buybtn" data-code="8725" data-name="MS&amp;ADインシュアランスグループ"
-                  data-in="4962.0">🛒 購入登録</button>
+          <button class="btn chartbtn" data-code="8801" data-name="三井不動産">📈 チャート</button>
+          <button class="btn buy buybtn" data-code="8801" data-name="三井不動産"
+                  data-in="1546.5">🛒 購入登録</button>
         </div>
       </div>
     </details>
@@ -575,7 +575,7 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
                     data-name="INPEX">📈</button>
           </div>
           <ul class="hits"><li>BBスクイーズ形成中（ブレイク待ち）</li></ul>
-          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.35%</b> / 勝率 52%</div>
+          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.34%</b> / 勝率 52%</div>
         </div>
         <div class="hold">
           <div class="hold-head">
@@ -586,20 +586,8 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
             <button class="btn small chartbtn" data-code="1721"
                     data-name="コムシスホールディングス">📈</button>
           </div>
-          <ul class="hits"><li>GC接近（25日線が75日線まで0.8%）</li></ul>
-          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.35%</b> / 勝率 52%</div>
-        </div>
-        <div class="hold">
-          <div class="hold-head">
-            <span class="code">1812</span>
-            <span class="name">鹿島建設</span>
-            <span class="score" title="期待度">55</span>
-            <canvas class="spark" data-code="1812"></canvas>
-            <button class="btn small chartbtn" data-code="1812"
-                    data-name="鹿島建設">📈</button>
-          </div>
-          <ul class="hits"><li>GC接近（25日線が75日線まで0.8%）</li></ul>
-          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.35%</b> / 勝率 52%</div>
+          <ul class="hits"><li>GC接近（25日線が75日線まで0.5%）</li></ul>
+          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.34%</b> / 勝率 52%</div>
         </div>
         <div class="hold">
           <div class="hold-head">
@@ -611,7 +599,7 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
                     data-name="大和ハウス工業">📈</button>
           </div>
           <ul class="hits"><li>BBスクイーズ形成中（ブレイク待ち）</li></ul>
-          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.35%</b> / 勝率 52%</div>
+          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.34%</b> / 勝率 52%</div>
         </div>
         <div class="hold">
           <div class="hold-head">
@@ -623,7 +611,19 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
                     data-name="味の素">📈</button>
           </div>
           <ul class="hits"><li>BBスクイーズ形成中（ブレイク待ち）</li></ul>
-          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.35%</b> / 勝率 52%</div>
+          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.34%</b> / 勝率 52%</div>
+        </div>
+        <div class="hold">
+          <div class="hold-head">
+            <span class="code">2914</span>
+            <span class="name">日本たばこ産業</span>
+            <span class="score" title="期待度">55</span>
+            <canvas class="spark" data-code="2914"></canvas>
+            <button class="btn small chartbtn" data-code="2914"
+                    data-name="日本たばこ産業">📈</button>
+          </div>
+          <ul class="hits"><li>BBスクイーズ形成中（ブレイク待ち）</li></ul>
+          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.34%</b> / 勝率 52%</div>
         </div>
         <div class="hold">
           <div class="hold-head">
@@ -634,8 +634,8 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
             <button class="btn small chartbtn" data-code="3407"
                     data-name="旭化成">📈</button>
           </div>
-          <ul class="hits"><li>GC接近（25日線が75日線まで0.2%）</li></ul>
-          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.35%</b> / 勝率 52%</div>
+          <ul class="hits"><li>GC接近（25日線が75日線まで0.3%）</li></ul>
+          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.34%</b> / 勝率 52%</div>
         </div>
         <div class="hold">
           <div class="hold-head">
@@ -647,7 +647,7 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
                     data-name="住友化学">📈</button>
           </div>
           <ul class="hits"><li>BBスクイーズ形成中（ブレイク待ち）</li></ul>
-          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.35%</b> / 勝率 52%</div>
+          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.34%</b> / 勝率 52%</div>
         </div>
         <div class="hold">
           <div class="hold-head">
@@ -659,7 +659,7 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
                     data-name="日産化学">📈</button>
           </div>
           <ul class="hits"><li>BBスクイーズ形成中（ブレイク待ち）</li></ul>
-          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.35%</b> / 勝率 52%</div>
+          <div class="pcard-detail">発火時の期待値（過去3年・5日後）: <b style="color:#7ee787">+0.34%</b> / 勝率 52%</div>
         </div></div>
     <h2>■ 適時開示（ユニバース・直近2日）</h2><div class="holds">
         <div class="hold">
@@ -728,8 +728,8 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
 
   <section class="tabpanel" id="tab-etc">
     
-    <h2>■ 答え合わせ（実運用のピック実績）</h2><p>2026-12-10ピック 10銘柄: 5日後平均 <b>-4.3%</b>（勝率 2/10）</p><table class="rev"><thead><tr><th>系統</th><th>件数</th><th>平均</th><th>勝率</th></tr></thead><tbody><tr><td>anomaly</td><td>928</td><td>-0.8%</td><td>43%</td></tr><tr><td>catalyst</td><td>208</td><td>+0.5%</td><td>52%</td></tr><tr><td>tech</td><td>1735</td><td>-0.3%</td><td>47%</td></tr><tr><td>volume</td><td>798</td><td>-0.5%</td><td>44%</td></tr></tbody></table>
-    <h2>■ バックテスト（過去データ検証）</h2><p class="muted">2024-05-10〜2026-12-08 のユニバース日足で、各シグナル発生から5営業日後の騰落を集計。「基準」行を上回る系統（✓）に優位性。現ユニバース構成での検証のため生存者バイアスあり・目安。カタリスト系は対象外。</p><table class="rev"><thead><tr><th>系統</th><th>回数</th><th>平均</th><th>勝率</th></tr></thead><tbody><tr style="color:#8b949e"><td>基準（全営業日）</td><td>86,940</td><td>+0.44%</td><td>53%</td></tr><tr><td>★2系統以上（本命）</td><td>7,878</td><td>+0.19%</td><td>50%</td></tr><tr><td>②出来高・需給</td><td>6,564</td><td>+0.36%</td><td>51%</td></tr><tr><td>③テクニカル</td><td>39,034</td><td>+0.35%</td><td>52%</td></tr><tr><td>⑦アノマリー</td><td>6,736</td><td>+0.19%</td><td>50%</td></tr><tr><td>アルゴ痕跡</td><td>19</td><td>-0.12%</td><td>47%</td></tr></tbody></table>
+    <h2>■ 答え合わせ（実運用のピック実績）</h2><p>2026-12-11ピック 10銘柄: 5日後平均 <b>-3.8%</b>（勝率 1/10）</p><table class="rev"><thead><tr><th>系統</th><th>件数</th><th>平均</th><th>勝率</th></tr></thead><tbody><tr><td>anomaly</td><td>933</td><td>-0.9%</td><td>42%</td></tr><tr><td>catalyst</td><td>208</td><td>+0.5%</td><td>52%</td></tr><tr><td>tech</td><td>1751</td><td>-0.3%</td><td>47%</td></tr><tr><td>volume</td><td>801</td><td>-0.6%</td><td>44%</td></tr></tbody></table>
+    <h2>■ バックテスト（過去データ検証）</h2><p class="muted">2024-05-10〜2026-12-09 のユニバース日足で、各シグナル発生から5営業日後の騰落を集計。「基準」行を上回る系統（✓）に優位性。現ユニバース構成での検証のため生存者バイアスあり・目安。カタリスト系は対象外。</p><table class="rev"><thead><tr><th>系統</th><th>回数</th><th>平均</th><th>勝率</th></tr></thead><tbody><tr style="color:#8b949e"><td>基準（全営業日）</td><td>87,078</td><td>+0.43%</td><td>53%</td></tr><tr><td>★2系統以上（本命）</td><td>7,882</td><td>+0.19%</td><td>50%</td></tr><tr><td>②出来高・需給</td><td>6,570</td><td>+0.36%</td><td>51%</td></tr><tr><td>③テクニカル</td><td>39,090</td><td>+0.34%</td><td>52%</td></tr><tr><td>⑦アノマリー</td><td>6,740</td><td>+0.19%</td><td>50%</td></tr><tr><td>アルゴ痕跡</td><td>19</td><td>-0.12%</td><td>47%</td></tr></tbody></table>
   </section>
 
   <footer>
@@ -771,7 +771,7 @@ footer { margin-top:26px; font-size:.7rem; color:var(--muted); }
 
 <script>
 const RISK_PCT = 1.0;
-const CANDS = [{"code": "4901", "in": 3941.0, "stop": 3763.4}, {"code": "7912", "in": 2609.5, "stop": 2473.5}, {"code": "4543", "in": 2574.0, "stop": 2399.9}, {"code": "7270", "in": 2819.5, "stop": 2687.0}, {"code": "1803", "in": 2212.5, "stop": 2080.8}, {"code": "3092", "in": 1217.0, "stop": 1118.8}, {"code": "9008", "in": 739.6, "stop": 698.1}, {"code": "2413", "in": 1806.5, "stop": 1642.4}, {"code": "3402", "in": 1443.5, "stop": 1360.6}, {"code": "8725", "in": 4962.0, "stop": 4671.9}];
+const CANDS = [{"code": "9201", "in": 3746.0, "stop": 3564.2}, {"code": "9202", "in": 3563.0, "stop": 3396.4}, {"code": "7912", "in": 2581.0, "stop": 2445.8}, {"code": "9766", "in": 30130.0, "stop": 27703.5}, {"code": "9984", "in": 3638.0, "stop": 2884.6}, {"code": "8830", "in": 3542.0, "stop": 3341.1}, {"code": "1803", "in": 2170.5, "stop": 2037.4}, {"code": "6532", "in": 14150.0, "stop": 12830.6}, {"code": "4502", "in": 6965.0, "stop": 6587.0}, {"code": "8801", "in": 1546.5, "stop": 1469.4}];
 const IS_ARCHIVE = location.pathname.includes('/reports/');
 const PRICES_URL = (IS_ARCHIVE ? '../' : '') + 'prices.json';
 let PRICES = null;
